@@ -2,12 +2,13 @@ import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
   output: "export",
+  basePath: "/linkfuse",
+  assetPrefix: "/linkfuse/",
+  trailingSlash: true,
+  skipTrailingSlashRedirect: true,
   images: {
     unoptimized: true,
   },
-  // GitHub Pages serves from /linkfuse subdirectory
-  basePath: "/linkfuse",
-  assetPrefix: "/linkfuse/",
 };
 
 export default nextConfig;
